@@ -1,6 +1,6 @@
 # 郑州大学主校区三维漫游
 
-[进入校园](http://mypage.pzjripples.site/zzu-build/) · [全校鸟瞰](http://mypage.pzjripples.site/zzu-build/#overview) · [南核心教学区](http://mypage.pzjripples.site/zzu-build/index.html#south)
+[进入校园](https://zzubuild.pzjripples.site/) · [全校鸟瞰](https://zzubuild.pzjripples.site/#overview) · [南核心教学区](https://zzubuild.pzjripples.site/#south)
 
 鼠标左键拖动旋转，右键拖动平移，滚轮缩放。双击校园地面可以定位，点击地标和底部缩略图可以切换场景。
 
