@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#223745" />
+    <title>郑州大学 · 主校区三维漫游</title>
+    <script type="module" crossorigin src="./assets/index-CvWBAE0s.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CkaTNoem.css">
+  </head>
+  <body>
+    <canvas id="world" aria-label="郑州大学主校区三维场景"></canvas>
+    <div class="shading"></div>
+    <div id="markers"></div>
+    <header>
+      <div class="brand"><img src="./zzu.png" alt="郑州大学" /><span>主校区漫游</span></div>
+      <nav>
+        <a
+          id="reference"
+          class="glass pill"
+          hidden
+          href="https://map.hnshgis.com/zzdx-tiler25/index.html"
+          target="_blank"
+          rel="noopener"
+          >对照原图 ↗</a
+        >
+        <button class="glass pill" id="map"></button>
+        <div class="switch">
+          <button id="time" class="glass pill" aria-haspopup="true" aria-expanded="false"></button>
+          <div id="times" class="glass" hidden></div>
+        </div>
+        <button
+          class="glass pill"
+          id="labels"
+          title="显示或隐藏地标"
+          aria-label="显示或隐藏地标"
+          aria-pressed="true"
+        ></button>
+        <button class="glass round" id="full" title="全屏浏览" aria-label="全屏浏览"></button>
+      </nav>
+    </header>
+    <aside>
+      <button id="north" title="朝向正北" aria-label="朝向正北" class="glass"><span>N</span><i></i></button>
+      <div class="glass zoom">
+        <button id="plus" title="放大" aria-label="放大"></button>
+        <button id="minus" title="缩小" aria-label="缩小"></button>
+      </div>
+      <button id="reset" class="glass round" title="重置当前视角" aria-label="重置当前视角"></button>
+    </aside>
+    <footer>
+      <div class="line">
+        <div class="heading">
+          <div class="eyebrow"><b></b><span id="english"></span></div>
+          <div class="name">
+            <h1></h1>
+            <button id="info" title="查看场景介绍" aria-label="查看场景介绍"></button>
+          </div>
+        </div>
+        <div id="guide"></div>
+        <button class="glass pill" id="tour"></button>
+      </div>
+      <div class="gallery">
+        <button id="prev" class="round glass" aria-label="上一个场景"></button>
+        <div id="scenes" aria-label="场景列表"></div>
+        <button id="next" class="round glass" aria-label="下一个场景"></button>
+      </div>
+    </footer>
+    <dialog>
+      <button id="close" aria-label="关闭"></button>
+      <h2></h2>
+      <p id="blurb"></p>
+      <h3>漫游操作</h3>
+      <p>
+        拖动鼠标左键旋转视角，右键拖动平移，滚轮缩放。双击校园地面可以直接拉近到该处。触屏支持单指旋转、双指平移与缩放。点击地标或下方缩略图切换场景，按左右方向键前往相邻场景。
+      </p>
+      <h3>关于模型</h3>
+      <p>
+        本作品为郑州大学主校区的风格化三维示意。楼体细节、距离和植被按公开资料近似重建，部分建筑已简化。光照为模拟效果，场景仅供游览。
+      </p>
+      <div class="sources">
+        <a href="https://map.hnshgis.com/zzdx-tiler25/index.html" target="_blank" rel="noopener"
+          >校园仿真图 ↗</a
+        >
+        <a href="https://www7.zzu.edu.cn/yxwz/zdmj.htm" target="_blank" rel="noopener">校园实景相册 ↗</a>
+        <a href="https://www7.zzu.edu.cn/yxwz/tsxzc.htm" target="_blank" rel="noopener">主校区平面图 ↗</a
+        ><a href="https://ao.zzu.edu.cn/info/1002/4405.htm" target="_blank" rel="noopener"
+          >校园建筑与文化 ↗</a
+        ><a href="https://www.zzu.edu.cn/" target="_blank" rel="noopener">学校官网 ↗</a>
+      </div>
+    </dialog>
+    <div id="loading"><img src="./zzu.png" alt="郑州大学" /><span>正在构建校园场景…</span></div>
+  </body>
+</html>
