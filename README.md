@@ -6,6 +6,12 @@
 
 [体育场西入口](https://zzubuild.pzjripples.site/#entrance) · [校园围墙](https://zzubuild.pzjripples.site/#wall) · [东南门](https://zzubuild.pzjripples.site/#southeast) · [东北门](https://zzubuild.pzjripples.site/#northeast) · [西北门](https://zzubuild.pzjripples.site/#northwest) · [眉湖](https://zzubuild.pzjripples.site/#lake)
 
+[中核西侧](https://zzubuild.pzjripples.site/#core-west) · [临湖斜景](https://zzubuild.pzjripples.site/#lakeside) · [门廊近景](https://zzubuild.pzjripples.site/#portico)
+
+[荷园商业街](https://zzubuild.pzjripples.site/#street) · [街角近景](https://zzubuild.pzjripples.site/#shops) · [西侧餐厅](https://zzubuild.pzjripples.site/#heyuan-west)
+
+中核西侧依据[郑大校园风景](https://www.zzu.edu.cn/dxwh/zdyx/xyfj.htm)中的临湖实景与[校园仿真图](https://map.hnshgis.com/zzdx-tiler25/index.html)近似重建。荷园商业街按[校方生活指南](https://www5.zzu.edu.cn/mkszy/info/1018/6272.htm)描述的两段双层布局建模，店铺招牌仅示意服务类型。楼高、窗格和景观位置未经实测。
+
 场景范围以校内为限。主场从东南侧以约 28° 俯角向西北看，使用平行投影，近距离逐渐过渡为透视。点击「地标」可隐藏草坪上的场名。
 
 鼠标左键拖动旋转，右键拖动平移，滚轮缩放。双击校园地面可以定位，点击地标和底部缩略图可以切换场景。
