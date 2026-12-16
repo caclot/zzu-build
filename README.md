@@ -1,24 +1,24 @@
 # 郑州大学主校区三维漫游
 
-当前版本含 52 个视角。自定义域名的证书尚未通过验证，在线入口暂用 HTTP。也可从 GitHub [下载离线版](https://github.com/caclot/zzu-build/raw/refs/heads/main/index.html)。
+当前版本含 52 个视角。网站已启用 HTTPS。也可从 GitHub [下载离线版](https://github.com/caclot/zzu-build/raw/refs/heads/main/index.html)。
 
-[进入校园](http://zzubuild.pzjripples.site/) · [全校鸟瞰](http://zzubuild.pzjripples.site/#overview) · [南核心教学区](http://zzubuild.pzjripples.site/#south)
+[进入校园](https://zzubuild.pzjripples.site/) · [全校鸟瞰](https://zzubuild.pzjripples.site/#overview) · [南核心教学区](https://zzubuild.pzjripples.site/#south)
 
-[钟楼日景](http://zzubuild.pzjripples.site/#tower) · [夜间灯光秀](http://zzubuild.pzjripples.site/#show) · [广场全景](http://zzubuild.pzjripples.site/#plaza) · [塔顶挑台](http://zzubuild.pzjripples.site/#bells) · [池畔喷泉](http://zzubuild.pzjripples.site/#fountain)
+[钟楼日景](https://zzubuild.pzjripples.site/#tower) · [夜间灯光秀](https://zzubuild.pzjripples.site/#show) · [广场全景](https://zzubuild.pzjripples.site/#plaza) · [塔顶挑台](https://zzubuild.pzjripples.site/#bells) · [池畔喷泉](https://zzubuild.pzjripples.site/#fountain)
 
-[东门](http://zzubuild.pzjripples.site/#east) · [校名墙](http://zzubuild.pzjripples.site/#sign) · [南门](http://zzubuild.pzjripples.site/#south-gate) · [北门](http://zzubuild.pzjripples.site/#north-gate)
+[东门](https://zzubuild.pzjripples.site/#east) · [校名墙](https://zzubuild.pzjripples.site/#sign) · [南门](https://zzubuild.pzjripples.site/#south-gate) · [北门](https://zzubuild.pzjripples.site/#north-gate)
 
-[行政楼正面](http://zzubuild.pzjripples.site/#admin) · [行政楼侧景](http://zzubuild.pzjripples.site/#flag) · [正人堂](http://zzubuild.pzjripples.site/#hall) · [五星广场](http://zzubuild.pzjripples.site/#star)
+[行政楼正面](https://zzubuild.pzjripples.site/#admin) · [行政楼侧景](https://zzubuild.pzjripples.site/#flag) · [正人堂](https://zzubuild.pzjripples.site/#hall) · [五星广场](https://zzubuild.pzjripples.site/#star)
 
-[中核东门廊](http://zzubuild.pzjripples.site/#core-east) · [南核叠水](http://zzubuild.pzjripples.site/#cascade) · [放射喷泉](http://zzubuild.pzjripples.site/#spring) · [沿岸水弧](http://zzubuild.pzjripples.site/#jets)
+[中核东门廊](https://zzubuild.pzjripples.site/#core-east) · [南核叠水](https://zzubuild.pzjripples.site/#cascade) · [放射喷泉](https://zzubuild.pzjripples.site/#spring) · [沿岸水弧](https://zzubuild.pzjripples.site/#jets)
 
-[本源体育场斜景](http://zzubuild.pzjripples.site/#stadium) · [整个体育场片区](http://zzubuild.pzjripples.site/#sports) · [西看台近景](http://zzubuild.pzjripples.site/#stand)
+[本源体育场斜景](https://zzubuild.pzjripples.site/#stadium) · [整个体育场片区](https://zzubuild.pzjripples.site/#sports) · [西看台近景](https://zzubuild.pzjripples.site/#stand)
 
-[体育场西入口](http://zzubuild.pzjripples.site/#entrance) · [校园围墙](http://zzubuild.pzjripples.site/#wall) · [东南门](http://zzubuild.pzjripples.site/#southeast) · [东北门](http://zzubuild.pzjripples.site/#northeast) · [西北门](http://zzubuild.pzjripples.site/#northwest) · [眉湖](http://zzubuild.pzjripples.site/#lake)
+[体育场西入口](https://zzubuild.pzjripples.site/#entrance) · [校园围墙](https://zzubuild.pzjripples.site/#wall) · [东南门](https://zzubuild.pzjripples.site/#southeast) · [东北门](https://zzubuild.pzjripples.site/#northeast) · [西北门](https://zzubuild.pzjripples.site/#northwest) · [眉湖](https://zzubuild.pzjripples.site/#lake)
 
-[中核西侧](http://zzubuild.pzjripples.site/#core-west) · [临湖斜景](http://zzubuild.pzjripples.site/#lakeside) · [门廊近景](http://zzubuild.pzjripples.site/#portico)
+[中核西侧](https://zzubuild.pzjripples.site/#core-west) · [临湖斜景](https://zzubuild.pzjripples.site/#lakeside) · [门廊近景](https://zzubuild.pzjripples.site/#portico)
 
-[荷园商业街](http://zzubuild.pzjripples.site/#street) · [街角近景](http://zzubuild.pzjripples.site/#shops) · [西侧餐厅](http://zzubuild.pzjripples.site/#heyuan-west)
+[荷园商业街](https://zzubuild.pzjripples.site/#street) · [街角近景](https://zzubuild.pzjripples.site/#shops) · [西侧餐厅](https://zzubuild.pzjripples.site/#heyuan-west)
 
 中核西侧依据[郑大校园风景](https://www.zzu.edu.cn/dxwh/zdyx/xyfj.htm)中的临湖实景与[校园仿真图](https://map.hnshgis.com/zzdx-tiler25/index.html)近似重建。荷园商业街按[校方生活指南](https://www5.zzu.edu.cn/mkszy/info/1018/6272.htm)描述的两段双层布局建模，店铺招牌仅示意服务类型。楼高、窗格和景观位置未经实测。
 
